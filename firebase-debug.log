@@ -1,0 +1,42 @@
+[debug] [2026-07-06T12:52:58.789Z] ----------------------------------------------------------------------
+[debug] [2026-07-06T12:52:58.791Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Reagan\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig WEB --project speakeasyaac
+[debug] [2026-07-06T12:52:58.791Z] CLI Version:   15.22.4
+[debug] [2026-07-06T12:52:58.791Z] Platform:      win32
+[debug] [2026-07-06T12:52:58.791Z] Node Version:  v24.18.0
+[debug] [2026-07-06T12:52:58.792Z] Detected Agent: unknown
+[debug] [2026-07-06T12:52:58.792Z] Time:          Mon Jul 06 2026 12:52:58 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-07-06T12:52:58.792Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-06T12:52:59.096Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-07-06T12:52:59.100Z] > authorizing via signed-in user (agyemangreagan544@gmail.com)
+[debug] [2026-07-06T12:52:59.102Z] Checked if tokens are valid: true, expires at: 1783344259381
+[debug] [2026-07-06T12:52:59.103Z] Checked if tokens are valid: true, expires at: 1783344259381
+[debug] [2026-07-06T12:52:59.115Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps pageSize=100
+[debug] [2026-07-06T12:52:59.366Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100 failed, reason: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca
+[debug] [2026-07-06T12:52:59.367Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100
+[debug] [2026-07-06T12:52:59.936Z] FirebaseError: Failed to make request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100
+    at RetryOperation._fn (C:\Users\Reagan\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:316:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: Failed to list Firebase WEB apps. See firebase-debug.log for more info.
+[debug] [2026-07-06T12:53:06.524Z] ----------------------------------------------------------------------
+[debug] [2026-07-06T12:53:06.526Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Reagan\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig WEB --project speakeasyaac
+[debug] [2026-07-06T12:53:06.527Z] CLI Version:   15.22.4
+[debug] [2026-07-06T12:53:06.527Z] Platform:      win32
+[debug] [2026-07-06T12:53:06.527Z] Node Version:  v24.18.0
+[debug] [2026-07-06T12:53:06.527Z] Detected Agent: unknown
+[debug] [2026-07-06T12:53:06.527Z] Time:          Mon Jul 06 2026 12:53:06 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-07-06T12:53:06.527Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-06T12:53:06.798Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-07-06T12:53:06.799Z] > authorizing via signed-in user (agyemangreagan544@gmail.com)
+[debug] [2026-07-06T12:53:06.802Z] Checked if tokens are valid: true, expires at: 1783344259381
+[debug] [2026-07-06T12:53:06.802Z] Checked if tokens are valid: true, expires at: 1783344259381
+[debug] [2026-07-06T12:53:06.804Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps pageSize=100
+[debug] [2026-07-06T12:53:07.263Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100 failed, reason: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca
+[debug] [2026-07-06T12:53:07.264Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100
+[debug] [2026-07-06T12:53:07.801Z] FirebaseError: Failed to make request to https://firebase.googleapis.com/v1beta1/projects/speakeasyaac/webApps?pageSize=100
+    at RetryOperation._fn (C:\Users\Reagan\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:316:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: Failed to list Firebase WEB apps. See firebase-debug.log for more info.
